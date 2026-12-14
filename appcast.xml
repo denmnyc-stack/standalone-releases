@@ -8,6 +8,26 @@
 
     <!-- Latest version - new releases are inserted below this line -->
     <item>
+      <title>Version 2.0.6</title>
+      <pubDate>Sun, 13 Dec 2026 19:16:04 -0500</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>2.0.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>
+        <![CDATA[
+          <h2>Standalone 2.0.6</h2>
+          <p>Stability improvements and bug fixes.</p>
+        ]]>
+      </description>
+      <enclosure
+        url="https://github.com/denmnyc-stack/standalone-releases/releases/download/v2.0.6/Standalone-2.0.6.zip"
+        length="8666799"
+        type="application/octet-stream"
+        sparkle:edSignature="eVCkc4Q/lq+8VvqaaFkD03AbpZx7hNRuwFMao+Au+Dv21rp9Z1uDtqNW0jLDWEPuYtyq+qJ+IW8rBRQOJXO8Cg=="
+      />
+    </item>
+
+    <item>
       <title>Version 2.0.5</title>
       <pubDate>Mon, 30 Nov 2026 10:28:46 -0500</pubDate>
       <sparkle:version>21</sparkle:version>
